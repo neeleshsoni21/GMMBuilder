@@ -1,0 +1,23 @@
+# Python and macOS artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.DS_Store
+
+# Archived source and workflow files
+/src/backup/
+
+# Local experimental inputs and generated results
+/input/
+/output/
+/output_*/
+/random_c_atoms*.pdb
+*.zip
+*.map
+*.mrcs
+*.mrc
+/examples/nup85/nup85_AF.pdb
+!/examples/nup85/Nup85_Simulated_Map_10.mrc.zip
+!/examples/nup85/Nup85_loopRemoved_MaskMap_10.mrc.zip
+!/examples/nup85/nup85_AF.pdb.zip
