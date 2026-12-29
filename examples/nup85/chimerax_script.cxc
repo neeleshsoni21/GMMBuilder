@@ -2,9 +2,9 @@
 
 open Nup85_Simulated_Map_10.mrc
 
-open ../../output/nup85_unmasked.mrc
+open ../../output/nup85/nup85_unmasked.mrc
 
-open ../../output/nup85_masked.mrc
+open ../../output/nup85/nup85_masked.mrc
 
 open nup85_AF.pdb
 

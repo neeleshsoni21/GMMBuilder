@@ -7,6 +7,7 @@ __pycache__/
 
 # Archived source and workflow files
 /src/backup/
+/examples/NRIRCR_C1/backup/
 
 # Local experimental inputs and generated results
 /input/
@@ -21,3 +22,5 @@ __pycache__/
 !/examples/nup85/Nup85_Simulated_Map_10.mrc.zip
 !/examples/nup85/Nup85_loopRemoved_MaskMap_10.mrc.zip
 !/examples/nup85/nup85_AF.pdb.zip
+!/examples/NRIRCR_C1/Yeast_C1_CRIRNRBR_center_nomembrane_dusted_gauss5.mrc.zip
+!/examples/NRIRCR_C1/combined_maskmap30.mrc.zip

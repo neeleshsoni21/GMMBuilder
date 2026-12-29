@@ -1,0 +1,17 @@
+
+
+open Yeast_C1_CRIRNRBR_center_nomembrane_dusted_gauss5.mrc
+
+open combined_maskmap30.mrc
+
+open ../../output/basket/NRIRCR_gmmFit_withMask_Res30_gm500_unoccu_vis_sigma5.mrc
+
+
+volume #1 level 0.1597
+volume #1 color #d5d4a64b
+
+volume #2 level 0.3
+volume #2 color #96e2eb80
+
+volume #3 level 2.257e-07
+volume #3 color #8c93e1
